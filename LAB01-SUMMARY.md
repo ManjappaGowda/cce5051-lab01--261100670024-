@@ -1,4 +1,34 @@
-# Lab 01 · Advanced Git: Summary
+1. Conflict markers
+
+<<<<<<< HEAD
+Lead: Ravi
+||||||| 168fa86
+Lead: TBD
+=======
+Lead: Asha
+>>>>>>> feature/lead
+
+2. Explanation
+
+Base: Lead: TBD – the original common version before either branch was modified.
+
+Ours: Lead: Ravi – the modification made in the current main branch.
+
+Theirs: Lead: Asha – the modification made in the feature/lead branch.
+
+A merge conflict occurred because both branches modified the same line differently. Git could not automatically decide which change should be retained.
+
+3. Merge abort
+
+The command git merge --abort cancelled the ongoing merge and restored the repository to its pre-merge state. It was safe because Git could restore the original working tree and index without losing committed changes.
+
+4. Conflict resolution
+
+Resolved the conflict by keeping both contributions:
+
+Lead: Asha (co-lead: Ravi)
+
+Removed all conflict markers, staged the file using git add team.md, and committed the merge.# Lab 01 · Advanced Git: Summary
 
 <!--
 How to fill this in
