@@ -2,4 +2,4 @@
 
 This file is edited on two branches during evidence task E1 (see the Submission page).
 
-Preferred integration strategy: merge commits for shared feature branches
+Preferred integration strategy: merge commits for shared feature branches; rebase and fast-forward for feature branches.
