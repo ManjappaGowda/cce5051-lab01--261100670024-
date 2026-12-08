@@ -84,7 +84,41 @@ TODO
 **Where the rebase stopped, and why commit B didn't:** TODO
 
 **What *ours* / *theirs* meant at stop 1:** TODO
+Objective
 
+Resolve simultaneous merge conflicts across four files while preserving changes from both branches.
+
+Files resolved
+
+inventory.py – Combined discount and tax functionality.
+
+config.ini – Preserved INR currency and low-stock threshold of 3.
+
+README.md – Preserved both Discounts and Tax documentation.
+
+test_inventory.py – Combined existing tests and added the discount-then-tax test.
+
+Calculation
+
+Total = Price × Quantity × (1 − Discount/100) × (1 + Tax/100)
+
+Example:
+
+100 × 0.90 × 1.18 = 106.20
+
+Verification
+
+Executed python3 test_inventory.py.
+
+Verified all four tests passed.
+
+Checked that conflict markers were removed.
+
+Verified the merge commit and clean working tree.
+
+Learning outcome
+
+Learned to identify, inspect and resolve multiple simultaneous Git merge conflicts while preserving functionality from both branches.
 **`git range-diff main ORIG_HEAD HEAD`:**
 
 ```text
