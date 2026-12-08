@@ -13,13 +13,12 @@
 **Conflicted `team.md` (with diff3 markers):**
 
 ```text
-<<<<<<< HEAD
+Ours (main):
 Lead: Ravi
-||||||| 168fa86
+Base (common ancestor):
 Lead: TBD
-=======
+Theirs (incoming branch):
 Lead: Asha
->>>>>>> feature/lead
 ```
 
 **What base / ours / theirs represented here:**
@@ -50,21 +49,20 @@ Repo: cce5051
 **The `inventory.py` conflict as Git showed it:**
 
 ```python
-<<<<<<< HEAD
+Ours (main):
 def total_value(items, discount_pct=0):
     """Return the total value of (price, qty) items after a percentage discount."""
     subtotal = sum(line_total(p, q) for p, q in items)
     return round(subtotal * (100 - discount_pct) / 100, 2)
-||||||| 4920ff2
+Base (common ancestor):
 def total_value(items):
     """Return the total value of (price, qty) items."""
     return sum(line_total(p, q) for p, q in items)
-=======
+Theirs (incoming branch):
 def total_value(items, tax_pct=0):
     """Return the total value of (price, qty) items including sales tax."""
     subtotal = sum(line_total(p, q) for p, q in items)
     return round(subtotal * (100 + tax_pct) / 100, 2)
->>>>>>> feature/tax
 ```
 
 **My final `total_value`:**
