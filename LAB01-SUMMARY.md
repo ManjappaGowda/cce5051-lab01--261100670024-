@@ -382,7 +382,7 @@ The official checker confirmed 11 passed, 0 failed.
 ## Evidence tasks
 
 - **E1 merge commit (hash):** `f694da2` — Resolve evidence E1 merge conflict.
-- **E2 pull request URL and merge button used:** The branch creation link was `https://github.com/ManjappaGowda/cce5051-lab01--261100670024-/pull/new/evidence/merge-strategy`. I merged the pull request using GitHub's **Squash and merge** option. The exact numbered pull request URL was not retained.
+- **- **E2 pull request URL and merge button used:** [PR #1 – Add merge strategy evidence](https://github.com/ManjappaGowda/cce5051-lab01--261100670024-/pull/1). I merged the pull request using GitHub's **Squash and merge** option.
 
 **`./scripts/check.sh all` and `./scripts/check.sh evidence`:**
 
